@@ -23,7 +23,7 @@ C# • Java • GDScript
 SQL Server
 
 ### Tools
-Git • Linux • Windows
+Git • Linux • Windows • visual studio code • visual studio
 
 ---
 
